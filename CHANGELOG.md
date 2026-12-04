@@ -1,3 +1,27 @@
+## [1.5.15](https://github.com/JaCraig/request/compare/v1.5.14...v1.5.15) (2026-12-04)
+
+### Bug Fixes
+
+* bump @jacraig/woodchuck in the dependencies group ([a7fe615](https://github.com/JaCraig/request/commit/a7fe615507a37536773cf01bf9f2313a5823b806))
+* bump brace-expansion from 2.1.4 to 2.1.7 ([8fb28da](https://github.com/JaCraig/request/commit/8fb28dad384f79676c51e82799c2e2c6de9b16df))
+* bump cross-spawn from 7.0.6 to 7.1.2 ([cadee67](https://github.com/JaCraig/request/commit/cadee676db5f4b998bdf52c3b3f4c51cffe611d1))
+* bump markdown-it from 14.3.0 to 14.3.2 ([095a47c](https://github.com/JaCraig/request/commit/095a47ce62ab06aebbbe843b2315809353b83f49))
+* bump markdown-it from 14.3.2 to 14.3.3 ([c7a1bb7](https://github.com/JaCraig/request/commit/c7a1bb7025a0717ccf24ebf599483ace056cdc5f))
+* bump rollup from 4.63.5 to 4.64.0 in the dependencies group ([789d060](https://github.com/JaCraig/request/commit/789d0603111abf714196035808c292222778bb97))
+* bump rollup from 4.64.0 to 4.64.5 in the dependencies group ([95e6b19](https://github.com/JaCraig/request/commit/95e6b19f8c3585f4af178cc7ac0bacbc35b46893))
+* bump rollup from 4.67.4 to 4.68.0 in the dependencies group ([1bee440](https://github.com/JaCraig/request/commit/1bee440981a4441990f779a0c0847c7fecc7883e))
+* bump rollup from 4.68.8 to 4.69.0 in the dependencies group ([cd5d5f9](https://github.com/JaCraig/request/commit/cd5d5f91b8f85b1f9d2824a17c288aedafd71ce6))
+* bump serialize-javascript from 7.0.5 to 7.1.4 ([43241d8](https://github.com/JaCraig/request/commit/43241d8d39122a2cee7b9117132632244f45bddc))
+* bump terser from 5.51.2 to 5.51.4 ([f0b1b8f](https://github.com/JaCraig/request/commit/f0b1b8ffcb72037be74f8e525ee5d2b82f8ebc7b))
+* bump the dependencies group with 2 updates ([acb82b5](https://github.com/JaCraig/request/commit/acb82b54c7d8b6249bcbf93847e13ef29c3055b2))
+* bump the dependencies group with 3 updates ([69afcb7](https://github.com/JaCraig/request/commit/69afcb799d7025b168968c0460da25f8d4b8b86f))
+* bump the dependencies group with 3 updates ([50f1c9e](https://github.com/JaCraig/request/commit/50f1c9e802d851228423ce9dc1b39c4cb86522b8))
+* bump the dependencies group with 3 updates ([c614abb](https://github.com/JaCraig/request/commit/c614abb3b3ff04b0bbcee4a2bc81088011693dca))
+* bump the dependencies group with 3 updates ([0007334](https://github.com/JaCraig/request/commit/0007334ce2bf71e06088ba81724ae4e44eeb9ba9))
+* bump the dependencies group with 4 updates ([4ea2e1e](https://github.com/JaCraig/request/commit/4ea2e1ea1ac24152dce31fd5031b103c8affdb6d))
+* bump undici from 6.28.0 to 6.29.0 ([b117bf8](https://github.com/JaCraig/request/commit/b117bf8ec3ade75757a6d98783fcca89c4208ef4))
+* bump undici from 6.29.0 to 6.29.1 ([749fcb4](https://github.com/JaCraig/request/commit/749fcb44c634c52792108532f61aa28f0d6baaed))
+
 ## [1.5.14](https://github.com/JaCraig/request/compare/v1.5.13...v1.5.14) (2026-09-24)
 
 
